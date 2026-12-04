@@ -22,5 +22,5 @@ Replace `index.html`, then change `CACHE = "hieroglyph-v1"` in `sw.js` to `hiero
 
 | | | |
 |---|---|---|
-| ![Screenshot 1](screenshots/hieroglyphs1.png) | ![Screenshot 2](screenshots/hieroglyphs2.png) | ![Screenshot 3](screenshots/hieroglyphs3.png) |
-| ![Screenshot 4](screenshots/hieroglyphs4.png) | ![Screenshot 5](screenshots/hieroglyphs5.png) | |
+| ![Screenshot 1](screenshots/hieroglyphs1.png.png) | ![Screenshot 2](screenshots/hieroglyphs2.png.png) | ![Screenshot 3](screenshots/hieroglyphs3.png.png) |
+| ![Screenshot 4](screenshots/hieroglyphs4.png.png) | ![Screenshot 5](screenshots/hieroglyphs5.png.png) | |
