@@ -18,7 +18,7 @@ After the first visit it works offline.
 ## Updating
 Replace `index.html`, then change `CACHE = "hieroglyph-v1"` in `sw.js` to `hieroglyph-v2` so phones pick up the new version.
 
-## Screenshots
+## screenshots
 
 | Transliteration | Hieroglyphs | English |
 |---|---|---|
